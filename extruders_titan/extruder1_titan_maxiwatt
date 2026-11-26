@@ -22,4 +22,4 @@ position_min: 0
 position_max: 265
 
 [input_shaper]
-shaper_freq_x: 35  # frequency for the X mark of the test model
+# shaper_freq_x: 35  # frequency for the X mark of the test model
